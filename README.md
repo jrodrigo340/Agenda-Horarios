@@ -54,8 +54,12 @@ http://localhost:8080/agendamentos
 
 Configuração:
 
-JDBC URL: jdbc:h2:mem:agendamentos-db
-User: sa
+JDBC URL: 
+jdbc:h2:mem:agendamentos-db
+
+User: 
+sa
+
 Password: (vazio)
 
 ---
